@@ -1,0 +1,60 @@
+
+body {
+    background: #0f172a;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #e2e8f0;
+}
+
+/* SECTION */
+.goals-section {
+    padding: 110px 20px 60px; /* FIX navbar overlap */
+    text-align: center;
+}
+
+.goals-section h1 {
+    color: #38bdf8;
+    margin-bottom: 35px;
+    font-size: 2rem;
+}
+
+/* GRID */
+.goals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.goal-card {
+    background: #1e293b;
+    padding: 25px 20px;
+    border-radius: 10px;
+
+    transition: 0.25s ease;
+}
+
+/* ICON */
+.goal-card i {
+    font-size: 2rem;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* TITLE */
+.goal-card h2 {
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+/* TEXT */
+.goal-card p {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+/* HOVER (simple only) */
+.goal-card:hover {
+    transform: translateY(-5px);
+}

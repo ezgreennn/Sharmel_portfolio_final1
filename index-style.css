@@ -1,0 +1,43 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body{
+    background: #0f172a;
+    color: white;
+}
+
+/* HERO */
+.hero{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+}
+
+/* TEXT */
+.hero h1{
+    font-size: 50px;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.hero p{
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+}   

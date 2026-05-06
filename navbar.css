@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(2, 6, 23, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    z-index: 1000;
+}
+
+/* LOGO */
+nav h2 {
+    color: #38bdf8;
+    flex-shrink: 0; /* prevents shrinking */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    overflow-x: auto;
+    white-space: nowrap;
+    flex: 1;
+    justify-content: flex-end;
+    gap: 3px;           /* mas maliit na gap */
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 0.82rem;     /* mas maliit na font */
+    padding: 8px 9px;       /* mas maliit na padding */
+    border-radius: 6px;
+}

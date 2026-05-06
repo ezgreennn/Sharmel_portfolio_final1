@@ -1,0 +1,66 @@
+/* about-style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+/* Top spacing for fixed navbar */
+.about-container {
+    padding: 100px 40px 60px;
+    min-height: 100vh;
+}
+
+/* GRID */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CARD */
+.about-card {
+    background: #3e629c;
+    padding: 30px 25px;
+    border-radius: 16px;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.about-card:hover {
+    transform: translateY(-10px);   
+}
+
+.about-card h2 {
+    color: black;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #e0f2fe;
+}
+
+/* Optional: Add profile section later */
+.about-profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.about-profile img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+}
